@@ -175,7 +175,7 @@ Sensor → WebSocket → Go Backend → Temporal Workflow (evaluate vitals)
 | | |
 |---|---|
 | **Stack** | `Node.js 22` · `NestJS` · `TypeScript` · `Prisma 7` · `MySQL 8.4` · `Docker` |
-| **Context** | GEEK Internship Autumn 2026 — Backend Engineer Assessment |
+| **Context** | Backend Engineer Assessment |
 
 **The problem:** 10,000 fans try to buy the last 100 concert tickets simultaneously. Zero overselling allowed.
 
