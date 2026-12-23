@@ -153,7 +153,7 @@ export function highlights(c, entries) {
 export function stack(c,{stack}) {
   if (!stack.length || stack.length>16) throw new Error('Choose between 1 and 16 stack tools.');
   const {text,p} = c;
-  const columns=Math.min(stack.length,8);
+  const columns=stack.length>8 ? Math.ceil(stack.length/2) : stack.length;
   const step=Math.min(203,Math.floor(1218/columns)), tile=step-14;
   const body = title(c,'stack','Tech stack')+trail(1063,40,p)+stack.map((name,i)=>{
     const row=Math.floor(i/columns), count=Math.min(columns,stack.length-row*columns);

@@ -19,3 +19,13 @@ test('the six primary tools fill a centered single row', () => {
   assert.equal(tiles.length,6);
   assert.equal(+tiles[0][1],1280-Number(tiles.at(-1)[1])-Number(tiles.at(-1)[2]));
 });
+
+test('the expanded tech stack uses two rows of six equal tiles', () => {
+  const tools=['Java','Spring Boot','MySQL','Redis','Apache Kafka','Docker',
+    'Kubernetes','AWS EC2','Linux','Temporal','Terraform','GitHub Actions'];
+  const {body,alt}=stack(canvas('dark'),{stack:tools});
+  const tiles=[...body.matchAll(/<rect x="([\d.]+)" y="(94|297)" width="189"/g)];
+  assert.equal(tiles.length,12);
+  assert.deepEqual(tiles.slice(0,6).map(tile=>tile[1]),tiles.slice(6).map(tile=>tile[1]));
+  for (const tool of tools) assert.ok(alt.includes(tool));
+});

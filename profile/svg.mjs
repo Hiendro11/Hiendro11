@@ -117,6 +117,14 @@ export function logo(name,x,y,size,color) {
       <path d="M7 11v6m0-10v1m5 9v-6m0 2a3 3 0 0 1 6 0v4" stroke-linecap="round"/>
     </g>`;
   }
+  if (name==='AWS EC2') {
+    // Cloud compute icon aligned with the monochrome brand marks.
+    return `<g transform="translate(${x} ${y}) scale(${size/24})" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 19h-.5a4.5 4.5 0 0 1-.9-8.9 6.5 6.5 0 0 1 12.5-1.5 5.3 5.3 0 0 1 6 5.2 5.2 5.2 0 0 1-5.2 5.2H18"/>
+      <rect x="9" y="11" width="6" height="7" rx="1"/>
+      <path d="M11 14h2m-2-4v1m2-1v1m-2 7v2m2-2v2M7 13h2m-2 3h2m6-3h2m-2 3h2"/>
+    </g>`;
+  }
   const path = logoMap.get(name.toLowerCase());
   const fallback = name.toLowerCase()==='email'
     ? 'M2 4h20v16H2z M2 5l10 8 10-8'

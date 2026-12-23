@@ -12,7 +12,13 @@
     "MySQL",
     "Redis",
     "Apache Kafka",
-    "Docker"
+    "Docker",
+    "Kubernetes",
+    "AWS EC2",
+    "Linux",
+    "Temporal",
+    "Terraform",
+    "GitHub Actions"
   ],
   "vibe": {
     "tagline": "Design for retries, race conditions, and partial failure.",

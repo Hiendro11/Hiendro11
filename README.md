@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Tools — Java, Spring Boot, MySQL, Redis, Apache Kafka, Docker"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Tools — Java, Spring Boot, MySQL, Redis, Apache Kafka, Docker, Kubernetes, AWS EC2, Linux, Temporal, Terraform, GitHub Actions"></picture>
 </p>
 
 <p align="center">
