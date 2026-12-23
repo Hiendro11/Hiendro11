@@ -1,0 +1,160 @@
+{
+  "username": "Hiendro11",
+  "name": "Minh Hiển",
+  "pixelName": "HIEN",
+  "role": "Java Backend Developer · System Design",
+  "location": "Vietnam",
+  "portfolio": "https://github.com/Hiendro11",
+  "timeZone": "Asia/Ho_Chi_Minh",
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "MySQL",
+    "Redis",
+    "Apache Kafka",
+    "Docker"
+  ],
+  "vibe": {
+    "tagline": "Design for retries, race conditions, and partial failure.",
+    "items": [
+      {
+        "label": "LOCATION",
+        "value": "Vietnam · UTC+7"
+      },
+      {
+        "label": "BACKEND",
+        "value": "Java · Spring Boot"
+      },
+      {
+        "label": "FOCUS",
+        "value": "Transactions & concurrency"
+      },
+      {
+        "label": "SYSTEMS",
+        "value": "APIs · workflows · data"
+      }
+    ]
+  },
+  "mindset": [
+    "Treat retries as part of the API contract",
+    "Put inventory safeguards in the write path",
+    "Exercise concurrency with parallel requests",
+    "Make long-running work survive restarts"
+  ],
+  "projects": [
+    {
+      "name": "tracking-order",
+      "badge": "JAVA / API",
+      "logo": "orders.png",
+      "description": "Transactional checkout, inventory reservations and idempotent retries.",
+      "role": "Backend",
+      "stack": "Java, Spring Boot, MySQL",
+      "status": "Order management",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": null
+        },
+        {
+          "label": "Case study",
+          "url": "#tracking-order"
+        }
+      ]
+    },
+    {
+      "name": "concert-ticket-booking",
+      "badge": "TICKETING",
+      "logo": "ticketing.png",
+      "description": "Atomic SQL inventory updates with concurrency tests for bookings and vouchers.",
+      "role": "Backend",
+      "stack": "NestJS, Prisma, MySQL",
+      "status": "Concurrent booking",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Hiendro11/concert-ticket-booking"
+        },
+        {
+          "label": "Case study",
+          "url": "#concert-ticket-booking"
+        }
+      ]
+    },
+    {
+      "name": "Remote Patient Monitoring",
+      "badge": "TEAM PROJECT",
+      "logo": "monitoring.png",
+      "description": "Durable reminders and real-time patient telemetry with Temporal workflows and Redis Pub/Sub.",
+      "role": "Full-stack team",
+      "stack": "Go, Temporal, MongoDB, Redis",
+      "status": "Healthcare telemetry",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/buonnguwaaa/Remote-Patient-Monitoring"
+        },
+        {
+          "label": "Case study",
+          "url": "#remote-patient-monitoring"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/Hiendro11"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/hienkul/"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:txm.hien1102@gmail.com"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Checkout retries",
+      "lines": [
+        "Reuses the same order on repeated",
+        "requests with one checkout key."
+      ]
+    },
+    {
+      "title": "Ticket cancellation",
+      "lines": [
+        "Restores inventory once when",
+        "cancellation requests race."
+      ]
+    },
+    {
+      "title": "Patient reminders",
+      "lines": [
+        "Keeps reminder workflow state",
+        "across worker restarts."
+      ]
+    }
+  ],
+  "spotlight": {
+    "repository": "buonnguwaaa/Remote-Patient-Monitoring",
+    "pulls": [
+      {
+        "number": 239,
+        "title": "Assignment API and admin workflow",
+        "detail": "Added patient details to the assignment API and surfaced them in the admin UI."
+      },
+      {
+        "number": 205,
+        "title": "Refresh token concurrency",
+        "detail": "Serialized refreshes on concurrent 401s and redirected to login when refresh failed."
+      },
+      {
+        "number": 255,
+        "title": "Expo EAS Android build configuration",
+        "detail": "Updated the Android CI workflow to pass environment variables to Expo EAS builds."
+      }
+    ]
+  }
+}
