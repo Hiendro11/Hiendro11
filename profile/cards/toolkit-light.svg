@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="564" viewBox="0 0 960 564" role="img" aria-labelledby="title">
+<title id="title">Technology stack</title>
+<rect x="0.75" y="0.75" width="958.5" height="562.5" rx="18" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+<text x="26" y="36" fill="#1a2440" font-size="23" font-weight="700" letter-spacing="0">Technology stack</text>
+<rect x="26" y="56" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="38" y="80" fill="#3456b7" font-size="16" font-weight="700" letter-spacing="0">Java &amp; Spring</text>
+<rect x="38" y="90" width="61" height="32" rx="7" fill="#e9effd"/><text x="50" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Java</text>
+<rect x="107" y="90" width="126" height="32" rx="7" fill="#e9effd"/><text x="119" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Spring Boot</text>
+<rect x="241" y="90" width="164" height="32" rx="7" fill="#e9effd"/><text x="253" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Spring Data JPA</text>
+<rect x="38" y="127" width="164" height="32" rx="7" fill="#e9effd"/><text x="50" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Spring Security</text>
+<rect x="210" y="127" width="108" height="32" rx="7" fill="#e9effd"/><text x="222" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Hibernate</text>
+<rect x="326" y="127" width="70" height="32" rx="7" fill="#e9effd"/><text x="338" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Maven</text>
+<rect x="487" y="56" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="499" y="80" fill="#3456b7" font-size="16" font-weight="700" letter-spacing="0">Services &amp; APIs</text>
+<rect x="499" y="90" width="43" height="32" rx="7" fill="#e9effd"/><text x="511" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Go</text>
+<rect x="550" y="90" width="52" height="32" rx="7" fill="#e9effd"/><text x="562" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Gin</text>
+<rect x="610" y="90" width="117" height="32" rx="7" fill="#e9effd"/><text x="622" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">TypeScript</text>
+<rect x="735" y="90" width="89" height="32" rx="7" fill="#e9effd"/><text x="747" y="111" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Node.js</text>
+<rect x="499" y="127" width="80" height="32" rx="7" fill="#e9effd"/><text x="511" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">NestJS</text>
+<rect x="587" y="127" width="89" height="32" rx="7" fill="#e9effd"/><text x="599" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Express</text>
+<rect x="684" y="127" width="80" height="32" rx="7" fill="#e9effd"/><text x="696" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Python</text>
+<rect x="772" y="127" width="80" height="32" rx="7" fill="#e9effd"/><text x="784" y="148" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Django</text>
+<rect x="26" y="180" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="38" y="204" fill="#067569" font-size="16" font-weight="700" letter-spacing="0">Databases &amp; storage</text>
+<rect x="38" y="214" width="70" height="32" rx="7" fill="#e9effd"/><text x="50" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">MySQL</text>
+<rect x="116" y="214" width="117" height="32" rx="7" fill="#e9effd"/><text x="128" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">PostgreSQL</text>
+<rect x="241" y="214" width="89" height="32" rx="7" fill="#e9effd"/><text x="253" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">MongoDB</text>
+<rect x="338" y="214" width="70" height="32" rx="7" fill="#e9effd"/><text x="350" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Redis</text>
+<rect x="38" y="251" width="145" height="32" rx="7" fill="#e9effd"/><text x="50" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Elasticsearch</text>
+<rect x="191" y="251" width="70" height="32" rx="7" fill="#e9effd"/><text x="203" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">MinIO</text>
+<rect x="269" y="251" width="80" height="32" rx="7" fill="#e9effd"/><text x="281" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Prisma</text>
+<rect x="487" y="180" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="499" y="204" fill="#9b4910" font-size="16" font-weight="700" letter-spacing="0">Messaging &amp; workflows</text>
+<rect x="499" y="214" width="136" height="32" rx="7" fill="#e9effd"/><text x="511" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Apache Kafka</text>
+<rect x="643" y="214" width="98" height="32" rx="7" fill="#e9effd"/><text x="655" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">RabbitMQ</text>
+<rect x="749" y="214" width="145" height="32" rx="7" fill="#e9effd"/><text x="761" y="235" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Redis Pub/Sub</text>
+<rect x="499" y="251" width="98" height="32" rx="7" fill="#e9effd"/><text x="511" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Temporal</text>
+<rect x="605" y="251" width="80" height="32" rx="7" fill="#e9effd"/><text x="617" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Celery</text>
+<rect x="693" y="251" width="108" height="32" rx="7" fill="#e9effd"/><text x="705" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">WebSocket</text>
+<rect x="809" y="251" width="108" height="32" rx="7" fill="#e9effd"/><text x="821" y="272" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Socket.IO</text>
+<rect x="26" y="304" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="38" y="328" fill="#3456b7" font-size="16" font-weight="700" letter-spacing="0">Containers &amp; cloud</text>
+<rect x="38" y="338" width="80" height="32" rx="7" fill="#e9effd"/><text x="50" y="359" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Docker</text>
+<rect x="126" y="338" width="154" height="32" rx="7" fill="#e9effd"/><text x="138" y="359" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Docker Compose</text>
+<rect x="288" y="338" width="117" height="32" rx="7" fill="#e9effd"/><text x="300" y="359" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Kubernetes</text>
+<rect x="38" y="375" width="61" height="32" rx="7" fill="#e9effd"/><text x="50" y="396" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Helm</text>
+<rect x="107" y="375" width="108" height="32" rx="7" fill="#e9effd"/><text x="119" y="396" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Terraform</text>
+<rect x="223" y="375" width="89" height="32" rx="7" fill="#e9effd"/><text x="235" y="396" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">AWS EC2</text>
+<rect x="320" y="375" width="70" height="32" rx="7" fill="#e9effd"/><text x="332" y="396" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Nginx</text>
+<rect x="487" y="304" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="499" y="328" fill="#067569" font-size="16" font-weight="700" letter-spacing="0">CI/CD &amp; code quality</text>
+<rect x="499" y="338" width="154" height="32" rx="7" fill="#e9effd"/><text x="511" y="359" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">GitHub Actions</text>
+<rect x="661" y="338" width="136" height="32" rx="7" fill="#e9effd"/><text x="673" y="359" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">GitLab CI/CD</text>
+<rect x="805" y="338" width="108" height="32" rx="7" fill="#e9effd"/><text x="817" y="359" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">SonarQube</text>
+<rect x="499" y="375" width="52" height="32" rx="7" fill="#e9effd"/><text x="511" y="396" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Git</text>
+<rect x="559" y="375" width="70" height="32" rx="7" fill="#e9effd"/><text x="571" y="396" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Linux</text>
+<rect x="26" y="428" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="38" y="452" fill="#9b4910" font-size="16" font-weight="700" letter-spacing="0">Observability</text>
+<rect x="38" y="462" width="145" height="32" rx="7" fill="#e9effd"/><text x="50" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">OpenTelemetry</text>
+<rect x="191" y="462" width="117" height="32" rx="7" fill="#e9effd"/><text x="203" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Prometheus</text>
+<rect x="316" y="462" width="89" height="32" rx="7" fill="#e9effd"/><text x="328" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Grafana</text>
+<rect x="38" y="499" width="61" height="32" rx="7" fill="#e9effd"/><text x="50" y="520" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Loki</text>
+<rect x="487" y="428" width="447" height="112" rx="11" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<text x="499" y="452" fill="#3456b7" font-size="16" font-weight="700" letter-spacing="0">Testing &amp; load</text>
+<rect x="499" y="462" width="89" height="32" rx="7" fill="#e9effd"/><text x="511" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">JUnit 5</text>
+<rect x="596" y="462" width="89" height="32" rx="7" fill="#e9effd"/><text x="608" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Mockito</text>
+<rect x="693" y="462" width="61" height="32" rx="7" fill="#e9effd"/><text x="705" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Jest</text>
+<rect x="762" y="462" width="108" height="32" rx="7" fill="#e9effd"/><text x="774" y="483" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Supertest</text>
+<rect x="499" y="499" width="154" height="32" rx="7" fill="#e9effd"/><text x="511" y="520" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">Testcontainers</text>
+<rect x="661" y="499" width="43" height="32" rx="7" fill="#e9effd"/><text x="673" y="520" fill="#1a2440" font-size="15" font-weight="700" letter-spacing="0">k6</text>
+</g>
+</svg>

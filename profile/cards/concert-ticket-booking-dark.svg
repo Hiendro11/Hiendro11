@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="213" viewBox="0 0 470 213" role="img" aria-labelledby="title">
+<title id="title">concert-ticket-booking</title>
+<rect x="0.75" y="0.75" width="468.5" height="211.5" rx="18" fill="#101522" stroke="#2c3956" stroke-width="1.5"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+<text x="26" y="37" fill="#ffc280" font-size="13" font-weight="700" letter-spacing="0.7">TICKETING BACKEND</text>
+<rect x="409" y="21" width="35" height="33" rx="8" fill="#172033"/>
+<path d="M422 42l9 -9m-7 0h7v7" fill="none" stroke="#ffc280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="80" fill="#eef3ff" font-size="25" font-weight="700" letter-spacing="0">concert-ticket-booking</text>
+<text x="26" y="116" fill="#adbbd3" font-size="18" font-weight="400" letter-spacing="0">Conditional SQL updates and</text>
+<text x="26" y="140" fill="#adbbd3" font-size="18" font-weight="400" letter-spacing="0">parallel-request concurrency tests.</text>
+<path d="M26 157H444" stroke="#2c3956" stroke-width="1.5" />
+<rect x="26" y="169" width="80" height="32" rx="7" fill="#172033"/><text x="38" y="190" fill="#ffc280" font-size="15" font-weight="700" letter-spacing="0">NestJS</text>
+<rect x="114" y="169" width="80" height="32" rx="7" fill="#172033"/><text x="126" y="190" fill="#ffc280" font-size="15" font-weight="700" letter-spacing="0">Prisma</text>
+<rect x="202" y="169" width="70" height="32" rx="7" fill="#172033"/><text x="214" y="190" fill="#ffc280" font-size="15" font-weight="700" letter-spacing="0">MySQL</text>
+</g>
+</svg>

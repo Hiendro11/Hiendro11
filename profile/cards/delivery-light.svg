@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="181" viewBox="0 0 470 181" role="img" aria-labelledby="title">
+<title id="title">Engineering delivery</title>
+<rect x="0.75" y="0.75" width="468.5" height="179.5" rx="18" fill="#f6f8ff" stroke="#c4d1ea" stroke-width="1.5"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+<text x="26" y="52" fill="#1a2440" font-size="25" font-weight="700" letter-spacing="0">Engineering delivery</text>
+<rect x="392" y="21" width="52" height="46" rx="9" fill="#e9effd"/>
+<path d="M0 29V0h29M6 22l7-7 5 5 10-12" transform="translate(403 28)" fill="none" stroke="#9b4910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 76H444" stroke="#c4d1ea" stroke-width="1.5" />
+<text x="26" y="107" fill="#465777" font-size="16.5" font-weight="400" letter-spacing="0">Concurrency and integration tests.</text>
+<text x="26" y="132" fill="#465777" font-size="16.5" font-weight="400" letter-spacing="0">GitLab CI/CD and SonarQube quality gates.</text>
+<text x="26" y="157" fill="#465777" font-size="16.5" font-weight="400" letter-spacing="0">Docker Compose deployments on AWS EC2.</text>
+</g>
+</svg>
